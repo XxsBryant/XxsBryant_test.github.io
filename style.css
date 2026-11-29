@@ -4,3 +4,21 @@ body {
   margin: 40px auto;
   padding: 0 20px;
 }
+
+/* ===== 导航 ===== */
+.nav {
+  display: flex;
+  gap: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e6e6ec;
+  margin-bottom: 24px;
+}
+
+.nav a {
+  color: #3b6ef5;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
