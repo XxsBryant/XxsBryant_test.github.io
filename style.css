@@ -1,5 +1,6 @@
+/* ===== 全局排版 ===== */
 body {
-  font-family:  "SimSun","Microsoft YaHei", "PingFang SC", sans-serif;
+  font-family: "SimSun", "Microsoft YaHei", "PingFang SC", sans-serif;
   max-width: 600px;
   margin: 40px auto;
   padding: 0 20px;
@@ -21,4 +22,28 @@ body {
 
 .nav a:hover {
   text-decoration: underline;
+}
+
+/* ===== 图片 ===== */
+/* 所有图片最宽不超过容器，手机上不溢出 */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 让图片区横排、自动换行、图之间留空隙 */
+.photos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+/* 图片区里的图统一成 240×240 的正方形 */
+.photos img {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;    /* 按比例铺满，多出来的裁掉，不变形 */
+  border-radius: 8px;   /* 圆角 */
+  cursor: zoom-in;      /* 鼠标变成放大镜，暗示"可以点开" */
 }

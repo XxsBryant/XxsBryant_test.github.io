@@ -1,21 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>关于我 · 我的网站</title>
-    <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于我 · 我的网站</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- 如果已经准备好 images/favicon.png，把下面这行的注释去掉即可 -->
+  <!-- <link rel="icon" href="images/favicon.png" /> -->
 </head>
 <body>
+  <!-- 顶部导航：两个页面共用同一段 -->
   <nav class="nav">
     <a href="index.html">首页</a>
     <a href="about.html">关于</a>
   </nav>
 
-    <h1>页面2</h1>
-    <p>今天学着添加多页面，我是一个正在学建站的人，这是我做的第二个界面。-2026.11.29</p>
-    <p>静态站的多页面，就是多个.html文件，互相用a标签（anchor（锚）的缩写，就是「链接」）</p>
+  <h1>页面2</h1>
+  <p>今天学着添加多页面，我是一个正在学建站的人，这是我做的第二个界面。-2026.11.29</p>
+  <p>静态站的多页面，就是多个 .html 文件，互相用 a 标签链接。</p>
 
-    <script src="script.js"></script>
+  <!-- ========== 图片区开始 ==========
+       一张图 = 一个 <a> 包住一个 <img>
+       <a href> 是点开后看到的大图（原图）
+       <img src> 是页面上显示的小图（缩略图）
+       两者必须都真实存在于 images 文件夹里
+  =================================== -->
+  <div class="photos">
+
+    <!-- 第 1 张 -->
+    <a href="images/iu-1-original.jpg" target="_blank" rel="noopener">
+      <img src="images/iu-1-thumb.jpg" alt="IU" width="240" />
+    </a>
+
+    <!-- 第 2 张 -->
+    <a href="images/iu-2-original.jpg" target="_blank" rel="noopener">
+      <img src="images/iu-2-thumb.jpg" alt="IU" width="240" />
+    </a>
+
+    <!-- 第 3 张 -->
+    <a href="images/liuyifei-1-original.jpg" target="_blank" rel="noopener">
+      <img src="images/liuyifei-1-thumb.jpg" alt="刘亦菲" width="240" />
+    </a>
+
+     <!-- 第 4 张 -->
+    <a href="images/liuyifei-2-original.jpg" target="_blank" rel="noopener">
+      <img src="images/liuyifei-2-thumb.jpg" alt="刘亦菲" width="240" />
+    </a>
+
+     <!-- 第 5 张 -->
+    <a href="images/liuyifei-3-original.jpg" target="_blank" rel="noopener">
+      <img src="images/liuyifei-3-thumb.jpg" alt="刘亦菲" width="240" />
+    </a>
+
+  </div>
+  <!-- ========== 图片区结束 ========== -->
+
+  <script src="script.js"></script>
 </body>
 </html>
